@@ -1,6 +1,6 @@
 # Arencio Vibrant Dark
 
-A vibrant dark theme for Visual Studio Code inspired by the passionate colors of Italian automotive design. Experience coding with the elegance and intensity of classic Italian sports cars.
+A vibrant theme collection for Visual Studio Code, inspired by the passionate colors of Italian automotive design. Choose from dark and light palettes tuned for readable syntax and a clear workbench.
 
 ![Theme Preview](https://raw.githubusercontent.com/DanyaalMajid/arencio-vibrant-dark/main/images/preview.png)
 
@@ -8,8 +8,8 @@ A vibrant dark theme for Visual Studio Code inspired by the passionate colors of
 
 - **Rich, vibrant colors** inspired by iconic Italian automotive paint schemes
 - **Carefully crafted syntax highlighting** for optimal readability
-- **Dark background** that reduces eye strain during long coding sessions
-- **High contrast** elements for better code distinction
+- **Dark and light palettes** with syntax colors tuned for readable contrast
+- **Classic and modern VS Code workbench colors**, including sidebars, tabs, and status surfaces
 - **Optimized for multiple languages** including JavaScript, TypeScript, Python, CSS, HTML, and more
 
 ## Installation
@@ -30,6 +30,10 @@ A vibrant dark theme for Visual Studio Code inspired by the passionate colors of
 3. Press Ctrl+Shift+P to open the command palette
 4. Type "Extensions: Install from VSIX"
 5. Select the downloaded .vsix file
+
+## Theme variants
+
+VS Code includes Arencio Vibrant Dark, Arencio Vibrant Dark V2, Arencio Vibrant Light, and Arencio Vibrant Light V2. The Modern UI color IDs are experimental and apply in supported VS Code builds when `workbench.experimental.modernUI` is enabled; the original workbench colors remain available for the classic layout.
 
 ## Feedback & Issues
 

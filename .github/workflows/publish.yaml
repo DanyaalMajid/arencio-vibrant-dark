@@ -1,0 +1,43 @@
+name: Publish extension
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Version tag to publish (must be the latest version tag)
+        required: true
+        type: string
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Check out release tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+          fetch-depth: 0
+      - name: Verify latest version tag
+        env:
+          RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          latest_tag="$(git tag --list 'v[0-9]*' --sort=-version:refname | sed -n '1p')"
+          if [ -z "$latest_tag" ]; then
+            echo "No version tags were found."
+            exit 1
+          fi
+          if [ "$RELEASE_TAG" != "$latest_tag" ]; then
+            echo "Refusing to publish $RELEASE_TAG; latest version tag is $latest_tag."
+            exit 1
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx @vscode/vsce publish --oidc

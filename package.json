@@ -1,47 +1,63 @@
 {
-  "name": "arencio-vibrant-dark",
-  "displayName": "Arencio Vibrant Dark",
-  "description": "A vibrant dark theme inspired by the rich colors of Italian automotive design",
-  "version": "1.1.0",
-  "publisher": "DanyaalMajid",
-  "engines": {
-    "vscode": "^1.74.0"
+  "bugs": {
+    "url": "https://github.com/DanyaalMajid/arencio-vibrant-dark/issues"
   },
   "categories": [
     "Themes"
-  ],
-  "keywords": [
-    "dark theme",
-    "vibrant",
-    "italian",
-    "automotive",
-    "arencio",
-    "orange",
-    "amoled",
-    "oled",
-    "high contrast"
   ],
   "contributes": {
     "themes": [
       {
         "label": "Arencio Vibrant Dark",
-        "uiTheme": "vs-dark",
-        "path": "./themes/arencio-vibrant-dark-color-theme.json"
+        "path": "./themes/arencio-vibrant-dark-color-theme.json",
+        "uiTheme": "vs-dark"
+      },
+      {
+        "label": "Arencio Vibrant Dark V2",
+        "path": "./themes/arencio-vibrant-dark-v2-color-theme.json",
+        "uiTheme": "vs-dark"
+      },
+      {
+        "label": "Arencio Vibrant Light",
+        "path": "./themes/arencio-vibrant-light-color-theme.json",
+        "uiTheme": "vs"
+      },
+      {
+        "label": "Arencio Vibrant Light V2",
+        "path": "./themes/arencio-vibrant-light-v2-color-theme.json",
+        "uiTheme": "vs"
       }
     ]
   },
-  "icon": "images/icon.png",
+  "description": "A vibrant theme collection inspired by the rich colors of Italian automotive design, featuring both dark and light variants",
+  "displayName": "Arencio Vibrant",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
   "galleryBanner": {
-    "color": "#1a1a1a",
+    "color": "#ff6b35",
     "theme": "dark"
   },
+  "homepage": "https://github.com/DanyaalMajid/arencio-vibrant-dark#readme",
+  "icon": "images/icon.png",
+  "keywords": [
+    "amoled",
+    "arencio",
+    "automotive",
+    "dark theme",
+    "light theme",
+    "high contrast",
+    "italian",
+    "oled",
+    "orange",
+    "vibrant"
+  ],
+  "license": "MIT",
+  "name": "arencio-vibrant-dark",
+  "publisher": "DanyaalMajid",
   "repository": {
     "type": "git",
     "url": "https://github.com/DanyaalMajid/arencio-vibrant-dark.git"
   },
-  "bugs": {
-    "url": "https://github.com/DanyaalMajid/arencio-vibrant-dark/issues"
-  },
-  "homepage": "https://github.com/DanyaalMajid/arencio-vibrant-dark#readme",
-  "license": "MIT"
+  "version": "1.2.0"
 }

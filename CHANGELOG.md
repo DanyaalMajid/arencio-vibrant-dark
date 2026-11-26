@@ -5,7 +5,24 @@ All notable changes to the "Arencio Vibrant Dark" extension will be documented i
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.0] - 2026-11-27
+
+### Added
+
+- Added the Arencio Vibrant Dark V2 theme and matching light and light V2 themes.
+
+### Changed
+
+- Improved contrast and workbench colors for both light themes.
+- Made light-theme editor overlays translucent so they preserve underlying syntax and decorations.
+- Restored the previous amber syntax color in the dark themes.
+- Added modern UI surface, tab, Activity Bar, and sidebar colors across the VS Code themes.
+
+## [1.1.0] - 2025-09-04
+
+### Changed
+
+- Updated the extension version to 1.1.0.
 
 ## [1.0.0] - 2025-09-04
 
