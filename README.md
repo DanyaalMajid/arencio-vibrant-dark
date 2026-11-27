@@ -1,48 +1,38 @@
 # Arencio Vibrant Dark
 
-A vibrant theme collection for Visual Studio Code, inspired by the passionate colors of Italian automotive design. Choose from dark and light palettes tuned for readable syntax and a clear workbench.
+A Visual Studio Code theme collection inspired by the bold colors of Italian automotive design. Choose from four palettes with vivid syntax colors and coordinated workbench surfaces.
 
-![Theme Preview](https://raw.githubusercontent.com/DanyaalMajid/arencio-vibrant-dark/main/images/preview.png)
+## Previews
 
-## Features
+| Dark theme | Light theme |
+| --- | --- |
+| ![Arencio Vibrant Dark preview from the VS Code extension host](https://raw.githubusercontent.com/DanyaalMajid/arencio-vibrant-dark/main/images/previews/vibrant-dark.png) | ![Arencio Vibrant Light preview from the VS Code extension host](https://raw.githubusercontent.com/DanyaalMajid/arencio-vibrant-dark/main/images/previews/vibrant-light.png) |
 
-- **Rich, vibrant colors** inspired by iconic Italian automotive paint schemes
-- **Carefully crafted syntax highlighting** for optimal readability
-- **Dark and light palettes** with syntax colors tuned for readable contrast
-- **Classic and modern VS Code workbench colors**, including sidebars, tabs, and status surfaces
-- **Optimized for multiple languages** including JavaScript, TypeScript, Python, CSS, HTML, and more
+## Choose a theme
 
-## Installation
+- **Arencio Vibrant Dark** — the original near-black palette.
+- **Arencio Vibrant Dark V2** — an alternate dark palette.
+- **Arencio Vibrant Light** — a warm light palette with darker, readable syntax colors.
+- **Arencio Vibrant Light V2** — an alternate light palette.
 
-### From VS Code Marketplace
+Both light themes use translucent editor overlays so selections and highlights preserve the code underneath. All four themes include classic workbench colors and additional colors for supported modern VS Code interfaces.
 
-1. Open Visual Studio Code
-2. Go to Extensions (Ctrl+Shift+X)
-3. Search for "Arencio Vibrant Dark"
-4. Click Install
-5. Go to File → Preferences → Color Theme
-6. Select "Arencio Vibrant Dark"
+## Install
 
-### Manual Installation
+1. Open the Extensions view with `Ctrl+Shift+X` (`⌘⇧X` on macOS).
+2. Search for **Arencio Vibrant** and install the extension.
+3. Open **Preferences: Color Theme** and choose an Arencio Vibrant theme.
 
-1. Download the .vsix file from the releases page
-2. Open VS Code
-3. Press Ctrl+Shift+P to open the command palette
-4. Type "Extensions: Install from VSIX"
-5. Select the downloaded .vsix file
+To install a downloaded `.vsix`, run **Extensions: Install from VSIX** from the Command Palette.
 
-## Theme variants
+## Modern workbench colors
 
-VS Code includes Arencio Vibrant Dark, Arencio Vibrant Dark V2, Arencio Vibrant Light, and Arencio Vibrant Light V2. The Modern UI color IDs are experimental and apply in supported VS Code builds when `workbench.experimental.modernUI` is enabled; the original workbench colors remain available for the classic layout.
+The modern interface colors apply in VS Code builds that support them when `workbench.experimental.modernUI` is enabled. The standard workbench colors remain defined for the classic interface.
 
-## Feedback & Issues
+## Feedback
 
-Found a bug or have a suggestion? Please open an issue on our [GitHub repository](https://github.com/DanyaalMajid/arencio-vibrant-dark/issues).
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
+[Report an issue](https://github.com/DanyaalMajid/arencio-vibrant-dark/issues) or submit a pull request on GitHub.
 
 ## License
 
-This theme is licensed under the [MIT License](LICENSE).
+MIT. See [LICENSE](LICENSE).
