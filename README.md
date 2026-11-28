@@ -27,7 +27,7 @@ To install a downloaded `.vsix`, run **Extensions: Install from VSIX** from the 
 
 ## Modern workbench colors
 
-The modern interface colors apply in VS Code builds that support them when `workbench.experimental.modernUI` is enabled. The standard workbench colors remain defined for the classic interface.
+The modern interface colors apply in VS Code builds that support them when `workbench.experimental.modernUI` is enabled. The standard workbench colors remain defined for the classic interface. In the dark themes, `#FF1B00` marks buttons, sidebar icons, and other active UI accents, while active modern tab text stays white for a calmer, readable label.
 
 ## Feedback
 
